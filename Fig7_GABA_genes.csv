@@ -1,0 +1,63 @@
+StrainID,Strain,Category,Gene,Gene2,Symb,Line,Count
+B. adolescentis PRL2019,B. adolescentis PRL2019,Badolescentis,gadab,gadab,Present,1.5,1
+B. adolescentis CS-1,B. adolescentis SH18,Badolescentis,gadab,gadab,Present,1.5,1
+B. adolescentis 0990,B. adolescentis SH39,Badolescentis,gadab,gadab,Present,1.5,1
+B. adolescentis 2FL-5484-M-3,B. adolescentis SH172,Badolescentis,gadab,gadab,Present,1.5,1
+B. adolescentis 8086,B. adolescentis SH38,Badolescentis,gadab,gadab,Present,1.5,1
+B. adolescentis 2FL-8993-M-7,B. adolescentis SH170,Badolescentis,gadab,gadab,Present,1.5,1
+B. adolescentis iVS-1,B. adolescentis iVS-1,Badolescentis,gadab,gadab,Present,1.5,1
+B. adolescentis L2-32,B. adolescentis L2-32,Badolescentis,gadab,gadab,Present,1.5,1
+B. adolescentis 3331,B. adolescentis SH36,Badolescentis,gadab,gadab,Present,1.5,1
+B. adolescentis TI-7227-B-D11-1,B. adolescentis SH171,Badolescentis,gadab,gadab,Present,1.5,1
+B. adolescentis IO-4,B. adolescentis SH60,Badolescentis,gadab,gadab,Present,1.5,1
+B. adolescentis ATCC 15703,B. adolescentis ATCC 15703,Badolescentis,gadab,gadab,Present,1.5,
+B. adolescentis 0238,B. adolescentis SH41,Badolescentis,gadab,gadab,Present,1.5,
+B. adolescentis TI-1717-B-D2-2,B. adolescentis SH169,Badolescentis,gadab2,gadab,Disrupted,1.5,1
+B. adolescentis LCZ3,B. adolescentis SH240,Badolescentis,gadab,gadab,Present,1.5,1
+B. animalis subsp. lactis HN019,B. lactis HN019,Comparator,gadab,gadab,Present,1.5,
+B. animalis subsp. lactis Bl-04,B. lactis Bl-04,Comparator,gadab,gadab,Present,1.5,
+B. animalis subsp. lactis BB-12,B. lactis BB-12,Comparator,gadab,gadab,Present,1.5,
+B. longum subsp. longum 35624,B. longum 35624,Comparator,gadab,gadab,Present,1.5,
+B. longum subsp. longum BB536,B. longum BB536,Comparator,gadab,gadab,Present,1.5,
+H. coagulans BC30,H. coagulans BC30,Comparator,gadab,gadab,Present,1.5,
+L. acidophilus NCFM,L. acidophilus NCFM,Comparator,gadab,gadab,Present,1.5,
+L. delbrueckii subsp. bulgaricus Lb14,L. bulgaricus ATCC 11842,Comparator,gadab,gadab,Present,1.5,
+L. paracasei Shirota (LcY),L. paracasei Shirota,Comparator,gadab,gadab,Present,1.5,
+L. plantarum 299v,L. plantarum 299v,Comparator,gadab,gadab,Present,1.5,1
+L. reuteri 6475 (MM4-1A),L. reuteri ATCC PTA 6475,Comparator,gadab,gadab,Present,1.5,
+L. rhamnosus GG,L. rhamnosus GG,Comparator,gadab,gadab,Present,1.5,
+L. rhamnosus HN001,L. rhamnosus HN001,Comparator,gadab,gadab,Present,1.5,
+Lactococcus lactis ATCC 11454,L. lactis ATCC 11454,Comparator,gadab,gadab,Present,1.5,1
+P. acidilactici ATCC 8042,P. acidilactici ATCC 8042,Comparator,gadab,gadab,Disrupted,1.5,
+S. thermophilus ATCC 19258,S. thermophilus ATCC 19258,Comparator,gadab,gadab,Present,1.5,
+B. adolescentis PRL2019,B. adolescentis PRL2019,Badolescentis,gadc,gadc,Present,1.1,1
+B. adolescentis CS-1,B. adolescentis SH18,Badolescentis,gadc,gadc,Present,1.1,1
+B. adolescentis 0990,B. adolescentis SH39,Badolescentis,gadc,gadc,Present,1.1,1
+B. adolescentis 2FL-5484-M-3,B. adolescentis SH172,Badolescentis,gadc,gadc,Present,1.1,1
+B. adolescentis 8086,B. adolescentis SH38,Badolescentis,gadc,gadc,Present,1.1,1
+B. adolescentis 2FL-8993-M-7,B. adolescentis SH170,Badolescentis,gadc,gadc,Present,1.1,1
+B. adolescentis iVS-1,B. adolescentis iVS-1,Badolescentis,gadc,gadc,Present,1.1,1
+B. adolescentis L2-32,B. adolescentis L2-32,Badolescentis,gadc,gadc,Present,1.1,1
+B. adolescentis 3331,B. adolescentis SH36,Badolescentis,gadc,gadc,Present,1.1,1
+B. adolescentis TI-7227-B-D11-1,B. adolescentis SH171,Badolescentis,gadc,gadc,Present,1.1,1
+B. adolescentis IO-4,B. adolescentis SH60,Badolescentis,gadc,gadc,Present,1.1,1
+B. adolescentis ATCC 15703,B. adolescentis ATCC 15703,Badolescentis,gadc,gadc,Present,1.1,
+B. adolescentis 0238,B. adolescentis SH41,Badolescentis,gadc,gadc,Present,1.1,
+B. adolescentis TI-1717-B-D2-2,B. adolescentis SH169,Badolescentis,gadc,gadc,Present,1.1,1
+B. adolescentis LCZ3,B. adolescentis SH240,Badolescentis,gadc,gadc,Present,1.1,1
+B. animalis subsp. lactis HN019,B. lactis HN019,Comparator,gadc,gadc,Present,1.1,
+B. animalis subsp. lactis Bl-04,B. lactis Bl-04,Comparator,gadc,gadc,Present,1.1,
+B. animalis subsp. lactis BB-12,B. lactis BB-12,Comparator,gadc,gadc,Present,1.1,
+B. longum subsp. longum 35624,B. longum 35624,Comparator,gadc,gadc,Present,1.1,
+B. longum subsp. longum BB536,B. longum BB536,Comparator,gadc,gadc,Present,1.1,
+H. coagulans BC30,H. coagulans BC30,Comparator,gadc,gadc,Present,1.1,
+L. acidophilus NCFM,L. acidophilus NCFM,Comparator,gadc,gadc,Present,1.1,1
+L. delbrueckii subsp. bulgaricus Lb14,L. bulgaricus ATCC 11842,Comparator,gadc,gadc,Present,1.1,
+L. paracasei Shirota (LcY),L. paracasei Shirota,Comparator,gadc,gadc,Present,1.1,
+L. plantarum 299v,L. plantarum 299v,Comparator,gadc,gadc,Present,1.1,
+L. reuteri 6475 (MM4-1A),L. reuteri ATCC PTA 6475,Comparator,gadc,gadc,Present,1.1,
+L. rhamnosus GG,L. rhamnosus GG,Comparator,gadc,gadc,Present,1.1,
+L. rhamnosus HN001,L. rhamnosus HN001,Comparator,gadc,gadc,Present,1.1,
+Lactococcus lactis ATCC 11454,L. lactis ATCC 11454,Comparator,gadc,gadc,Present,1.1,1
+P. acidilactici ATCC 8042,P. acidilactici ATCC 8042,Comparator,gadc,gadc,Present,1.1,1
+S. thermophilus ATCC 19258,S. thermophilus ATCC 19258,Comparator,gadc,gadc,Present,1.1,

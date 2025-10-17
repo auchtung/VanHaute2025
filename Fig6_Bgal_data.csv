@@ -1,0 +1,94 @@
+StrainID,StrainFull,Strain,Category,Phase,CellType,Substrate,Activity
+SH11,Bifidobacterium adolescentis ATCC 15703,B. adolescentis ATCC 15703,B.adolescentis,Midlog,Intact Cells,Lactose,13.1
+SH11,Bifidobacterium adolescentis ATCC 15703,B. adolescentis ATCC 15703,B.adolescentis,Midlog,Intact Cells,Lactose,13.7
+SH11,Bifidobacterium adolescentis ATCC 15703,B. adolescentis ATCC 15703,B.adolescentis,Midlog,Intact Cells,Lactose,13.6
+SH01,B. adolescentis iVS-1 ,B. adolescentis iVS-1 ,B.adolescentis,Midlog,Intact Cells,Lactose,78.1
+SH01,B. adolescentis iVS-1 ,B. adolescentis iVS-1 ,B.adolescentis,Midlog,Intact Cells,Lactose,79.4
+SH01,B. adolescentis iVS-1 ,B. adolescentis iVS-1 ,B.adolescentis,Midlog,Intact Cells,Lactose,77.4
+SH12,Bifidobacterium adolescentis L2-32,B. adolescentis L2-32,B.adolescentis,Midlog,Intact Cells,Lactose,27.2
+SH12,Bifidobacterium adolescentis L2-32,B. adolescentis L2-32,B.adolescentis,Midlog,Intact Cells,Lactose,28.4
+SH12,Bifidobacterium adolescentis L2-32,B. adolescentis L2-32,B.adolescentis,Midlog,Intact Cells,Lactose,28.5
+SH220,Bifidobacterium adolescentis PRL 2019,B. adolescentis PRL 2019,B.adolescentis,Midlog,Intact Cells,Lactose,21.7
+SH220,Bifidobacterium adolescentis PRL 2019,B. adolescentis PRL 2019,B.adolescentis,Midlog,Intact Cells,Lactose,21.6
+SH220,Bifidobacterium adolescentis PRL 2019,B. adolescentis PRL 2019,B.adolescentis,Midlog,Intact Cells,Lactose,22.2
+SH169,Bifidobacterium adolescentis TI-1717-B-D2-2,B. adolescentis SH169,B.adolescentis,Midlog,Intact Cells,Lactose,14.9
+SH169,Bifidobacterium adolescentis TI-1717-B-D2-2,B. adolescentis SH169,B.adolescentis,Midlog,Intact Cells,Lactose,14.9
+SH169,Bifidobacterium adolescentis TI-1717-B-D2-2,B. adolescentis SH169,B.adolescentis,Midlog,Intact Cells,Lactose,14.4
+SH170,Bifidobacterium adolescentis 2FL-8993-M-7,B. adolescentis SH170,B.adolescentis,Midlog,Intact Cells,Lactose,89
+SH170,Bifidobacterium adolescentis 2FL-8993-M-7,B. adolescentis SH170,B.adolescentis,Midlog,Intact Cells,Lactose,87.1
+SH170,Bifidobacterium adolescentis 2FL-8993-M-7,B. adolescentis SH170,B.adolescentis,Midlog,Intact Cells,Lactose,89.2
+SH171,Bifidobacterium adolescentis TI-7227-B-D11-1,B. adolescentis SH171,B.adolescentis,Midlog,Intact Cells,Lactose,106.8
+SH171,Bifidobacterium adolescentis TI-7227-B-D11-1,B. adolescentis SH171,B.adolescentis,Midlog,Intact Cells,Lactose,107.8
+SH171,Bifidobacterium adolescentis TI-7227-B-D11-1,B. adolescentis SH171,B.adolescentis,Midlog,Intact Cells,Lactose,108.4
+SH172,Bifidobacterium adolescentis 2FL-5484-M-3,B. adolescentis SH172,B.adolescentis,Midlog,Intact Cells,Lactose,23.3
+SH172,Bifidobacterium adolescentis 2FL-5484-M-3,B. adolescentis SH172,B.adolescentis,Midlog,Intact Cells,Lactose,25.1
+SH172,Bifidobacterium adolescentis 2FL-5484-M-3,B. adolescentis SH172,B.adolescentis,Midlog,Intact Cells,Lactose,24.8
+SH18,B. adolescentis SH18,B. adolescentis SH18,B.adolescentis,Midlog,Intact Cells,Lactose,68.7
+SH18,B. adolescentis SH18,B. adolescentis SH18,B.adolescentis,Midlog,Intact Cells,Lactose,68.1
+SH18,B. adolescentis SH18,B. adolescentis SH18,B.adolescentis,Midlog,Intact Cells,Lactose,71.1
+SH240,Bifidobacterium adolescentis LCZ3,B. adolescentis SH240,B.adolescentis,Midlog,Intact Cells,Lactose,19.1
+SH240,Bifidobacterium adolescentis LCZ3,B. adolescentis SH240,B.adolescentis,Midlog,Intact Cells,Lactose,21.6
+SH240,Bifidobacterium adolescentis LCZ3,B. adolescentis SH240,B.adolescentis,Midlog,Intact Cells,Lactose,21.1
+SH36,Bifidobacterium adolescentis 3331,B. adolescentis SH36,B.adolescentis,Midlog,Intact Cells,Lactose,226.4
+SH36,Bifidobacterium adolescentis 3331,B. adolescentis SH36,B.adolescentis,Midlog,Intact Cells,Lactose,226.6
+SH36,Bifidobacterium adolescentis 3331,B. adolescentis SH36,B.adolescentis,Midlog,Intact Cells,Lactose,222.2
+SH38,Bifidobacterium adolescentis 8086,B. adolescentis SH38,B.adolescentis,Midlog,Intact Cells,Lactose,12
+SH38,Bifidobacterium adolescentis 8086,B. adolescentis SH38,B.adolescentis,Midlog,Intact Cells,Lactose,12
+SH38,Bifidobacterium adolescentis 8086,B. adolescentis SH38,B.adolescentis,Midlog,Intact Cells,Lactose,12.4
+SH39,Bifidobacterium adolescentis 0990,B. adolescentis SH39,B.adolescentis,Midlog,Intact Cells,Lactose,231.9
+SH39,Bifidobacterium adolescentis 0990,B. adolescentis SH39,B.adolescentis,Midlog,Intact Cells,Lactose,231
+SH39,Bifidobacterium adolescentis 0990,B. adolescentis SH39,B.adolescentis,Midlog,Intact Cells,Lactose,232.2
+SH41,Bifidobacterium adolescentis 0238,B. adolescentis SH41,B.adolescentis,Midlog,Intact Cells,Lactose,25
+SH41,Bifidobacterium adolescentis 0238,B. adolescentis SH41,B.adolescentis,Midlog,Intact Cells,Lactose,25.5
+SH41,Bifidobacterium adolescentis 0238,B. adolescentis SH41,B.adolescentis,Midlog,Intact Cells,Lactose,25.5
+SH60,B. adolescentis SH60,B. adolescentis SH60,B.adolescentis,Midlog,Intact Cells,Lactose,1.6
+SH60,B. adolescentis SH60,B. adolescentis SH60,B.adolescentis,Midlog,Intact Cells,Lactose,2.1
+SH60,B. adolescentis SH60,B. adolescentis SH60,B.adolescentis,Midlog,Intact Cells,Lactose,2
+SH168,B. lactis BB-12,B. lactis BB-12,Comparator,Midlog,Intact Cells,Lactose,0
+SH168,B. lactis BB-12,B. lactis BB-12,Comparator,Midlog,Intact Cells,Lactose,0
+SH168,B. lactis BB-12,B. lactis BB-12,Comparator,Midlog,Intact Cells,Lactose,0
+SH99,B. lactis BI-04,B. lactis BI-04,Comparator,Midlog,Intact Cells,Lactose,0
+SH99,B. lactis BI-04,B. lactis BI-04,Comparator,Midlog,Intact Cells,Lactose,0
+SH99,B. lactis BI-04,B. lactis BI-04,Comparator,Midlog,Intact Cells,Lactose,0
+SH89,B. lactis HN019,B. lactis HN019,Comparator,Midlog,Intact Cells,Lactose,0.1
+SH89,B. lactis HN019,B. lactis HN019,Comparator,Midlog,Intact Cells,Lactose,0.1
+SH89,B. lactis HN019,B. lactis HN019,Comparator,Midlog,Intact Cells,Lactose,0.2
+SH23,B. longum 35624,B. longum 35624,Comparator,Midlog,Intact Cells,Lactose,0
+SH23,B. longum 35624,B. longum 35624,Comparator,Midlog,Intact Cells,Lactose,0
+SH23,B. longum 35624,B. longum 35624,Comparator,Midlog,Intact Cells,Lactose,0
+SH102,B. longum BB536,B. longum BB536,Comparator,Midlog,Intact Cells,Lactose,0.2
+SH102,B. longum BB536,B. longum BB536,Comparator,Midlog,Intact Cells,Lactose,0.2
+SH102,B. longum BB536,B. longum BB536,Comparator,Midlog,Intact Cells,Lactose,0.2
+SH141,H. coagulans BC30,H. coagulans BC30,Comparator,Midlog,Intact Cells,Lactose,0
+SH141,H. coagulans BC30,H. coagulans BC30,Comparator,Midlog,Intact Cells,Lactose,0
+SH141,H. coagulans BC30,H. coagulans BC30,Comparator,Midlog,Intact Cells,Lactose,0
+SH167,L. acidophilus NCFM,L. acidophilus NCFM,Comparator,Midlog,Intact Cells,Lactose,82.1
+SH167,L. acidophilus NCFM,L. acidophilus NCFM,Comparator,Midlog,Intact Cells,Lactose,81.3
+SH167,L. acidophilus NCFM,L. acidophilus NCFM,Comparator,Midlog,Intact Cells,Lactose,80.6
+SH199,L. bulgaricus ATCC 11842,L. bulgaricus ATCC 11842,Comparator,Midlog,Intact Cells,Lactose,59.4
+SH199,L. bulgaricus ATCC 11842,L. bulgaricus ATCC 11842,Comparator,Midlog,Intact Cells,Lactose,57.2
+SH199,L. bulgaricus ATCC 11842,L. bulgaricus ATCC 11842,Comparator,Midlog,Intact Cells,Lactose,51.8
+SH123,L. lactis ATCC 11454,L. lactis ATCC 11454,Comparator,Midlog,Intact Cells,Lactose,0
+SH123,L. lactis ATCC 11454,L. lactis ATCC 11454,Comparator,Midlog,Intact Cells,Lactose,0
+SH123,L. lactis ATCC 11454,L. lactis ATCC 11454,Comparator,Midlog,Intact Cells,Lactose,0
+SH103,L. paracasei Shirota,L. paracasei Shirota,Comparator,Midlog,Intact Cells,Lactose,0
+SH103,L. paracasei Shirota,L. paracasei Shirota,Comparator,Midlog,Intact Cells,Lactose,0
+SH103,L. paracasei Shirota,L. paracasei Shirota,Comparator,Midlog,Intact Cells,Lactose,0
+SH101,L. plantarum 299v,L. plantarum 299v,Comparator,Midlog,Intact Cells,Lactose,0
+SH101,L. plantarum 299v,L. plantarum 299v,Comparator,Midlog,Intact Cells,Lactose,0
+SH101,L. plantarum 299v,L. plantarum 299v,Comparator,Midlog,Intact Cells,Lactose,0
+SH164,L. reuteri ATCC PTA 6475,L. reuteri ATCC PTA 6475,Comparator,Midlog,Intact Cells,Lactose,0
+SH164,L. reuteri ATCC PTA 6475,L. reuteri ATCC PTA 6475,Comparator,Midlog,Intact Cells,Lactose,0
+SH164,L. reuteri ATCC PTA 6475,L. reuteri ATCC PTA 6475,Comparator,Midlog,Intact Cells,Lactose,0
+SH98,L. rhamnosus GG,L. rhamnosus GG,Comparator,Midlog,Intact Cells,Lactose,0
+SH98,L. rhamnosus GG,L. rhamnosus GG,Comparator,Midlog,Intact Cells,Lactose,0
+SH98,L. rhamnosus GG,L. rhamnosus GG,Comparator,Midlog,Intact Cells,Lactose,0
+SH104,L. rhamnosus HN001,L. rhamnosus HN001,Comparator,Midlog,Intact Cells,Lactose,0
+SH104,L. rhamnosus HN001,L. rhamnosus HN001,Comparator,Midlog,Intact Cells,Lactose,0
+SH104,L. rhamnosus HN001,L. rhamnosus HN001,Comparator,Midlog,Intact Cells,Lactose,0
+SH163,P. acidilactici ATCC 8042,P. acidilactici ATCC 8042,Comparator,Midlog,Intact Cells,Lactose,0
+SH163,P. acidilactici ATCC 8042,P. acidilactici ATCC 8042,Comparator,Midlog,Intact Cells,Lactose,0
+SH163,P. acidilactici ATCC 8042,P. acidilactici ATCC 8042,Comparator,Midlog,Intact Cells,Lactose,0
+SH166,S. thermophilus ATCC 19258,S. thermophilus ATCC 19258,Comparator,Midlog,Intact Cells,Lactose,10.8
+SH166,S. thermophilus ATCC 19258,S. thermophilus ATCC 19258,Comparator,Midlog,Intact Cells,Lactose,10.9
+SH166,S. thermophilus ATCC 19258,S. thermophilus ATCC 19258,Comparator,Midlog,Intact Cells,Lactose,10.4

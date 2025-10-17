@@ -1,0 +1,32 @@
+StrainID,Strain,iVS1,Category,mM GABA
+B. adolescentis PRL2019,B. adolescentis PRL2019,No,B.adolescentis,14.41233905
+B. adolescentis CS-1,B. adolescentis SH18,No,B.adolescentis,6.746375195
+B. adolescentis 0990,B. adolescentis SH39,No,B.adolescentis,6.393284244
+B. adolescentis 2FL-5484-M-3,B. adolescentis SH172,No,B.adolescentis,6.094266202
+B. adolescentis 8086,B. adolescentis SH38,No,B.adolescentis,4.761415072
+B. adolescentis 2FL-8993-M-7,B. adolescentis SH170,No,B.adolescentis,4.703496992
+B. adolescentis iVS-1,B. adolescentis iVS-1,Yes,B.adolescentis,4.581764042
+B. adolescentis L2-32,B. adolescentis L2-32,No,B.adolescentis,3.937559203
+B. adolescentis 3331,B. adolescentis SH36,No,B.adolescentis,3.803727445
+B. adolescentis TI-7227-B-D11-1,B. adolescentis SH171,No,B.adolescentis,0.795783152
+B. adolescentis IO-4 ,B. adolescentis SH60,No,B.adolescentis,0.608018737
+B. adolescentis ATCC 15703,B. adolescentis ATCC 15703,No,B.adolescentis,0
+B. adolescentis 0238,B. adolescentis SH41,No,B.adolescentis,0
+B. adolescentis TI-1717-B-D2-2,B. adolescentis SH169,No,B.adolescentis,0
+B. adolescentis LCZ3,B. adolescentis SH240,No,B.adolescentis,0.32
+B. animalis subsp. lactis HN019,B. lactis HN019,No,Comparator,0
+B. animalis subsp. lactis Bl-04,B. lactis Bl-04,No,Comparator,0
+B. animalis subsp. lactis BB-12,B. lactis BB-12,No,Comparator,0
+B. longum subsp. longum 35624,B. longum 35624,No,Comparator,0
+B. longum subsp. longum BB536,B. longum BB536,No,Comparator,0
+H. coagulans BC30,H. coagulans BC30,No,Comparator,0
+L. acidophilus NCFM,L. acidophilus NCFM,No,Comparator,0
+L. delbrueckii subsp. bulgaricus Lb14,L. bulgaricus ATCC 11842,No,Comparator,0
+L. paracasei Shirota (LcY),L. paracasei Shirota,No,Comparator,0
+L. plantarum 299v,L. plantarum 299v,No,Comparator,7.170307463
+L. reuteri 6475 (MM4-1A),L. reuteri ATCC PTA 6475,No,Comparator,0
+L. rhamnosus GG,L. rhamnosus GG,No,Comparator,0
+L. rhamnosus HN001,L. rhamnosus HN001,No,Comparator,0
+Lactococcus lactis ATCC 11454,L. lactis ATCC 11454,No,Comparator,3.9127348
+P. acidilactici ATCC 8042,P. acidilactici ATCC 8042,No,Comparator,0
+S. thermophilus ATCC 19258,S. thermophilus ATCC 19258,No,Comparator,0

@@ -1,0 +1,187 @@
+StrainID,Strain,Category,GHFamily,Count
+SH41,B. adolescentis SH41,B.adolescentis,GH13,16
+SH41,B. adolescentis SH41,B.adolescentis,GH31,1
+SH41,B. adolescentis SH41,B.adolescentis,GH77,2
+SH41,B. adolescentis SH41,B.adolescentis,CBM48,5
+SH41,B. adolescentis SH41,B.adolescentis,CBM25,3
+SH41,B. adolescentis SH41,B.adolescentis,CBM26,2
+SH39,B. adolescentis SH39,B.adolescentis,GH13,17
+SH39,B. adolescentis SH39,B.adolescentis,GH31,2
+SH39,B. adolescentis SH39,B.adolescentis,GH77,2
+SH39,B. adolescentis SH39,B.adolescentis,CBM48,5
+SH39,B. adolescentis SH39,B.adolescentis,CBM25,1
+SH39,B. adolescentis SH39,B.adolescentis,CBM26,3
+SH172,B. adolescentis SH172,B.adolescentis,GH13,15
+SH172,B. adolescentis SH172,B.adolescentis,GH31,0
+SH172,B. adolescentis SH172,B.adolescentis,GH77,2
+SH172,B. adolescentis SH172,B.adolescentis,CBM48,5
+SH172,B. adolescentis SH172,B.adolescentis,CBM25,2
+SH172,B. adolescentis SH172,B.adolescentis,CBM26,2
+SH170,B. adolescentis SH170,B.adolescentis,GH13,16
+SH170,B. adolescentis SH170,B.adolescentis,GH31,2
+SH170,B. adolescentis SH170,B.adolescentis,GH77,2
+SH170,B. adolescentis SH170,B.adolescentis,CBM48,5
+SH170,B. adolescentis SH170,B.adolescentis,CBM25,1
+SH170,B. adolescentis SH170,B.adolescentis,CBM26,1
+SH36,B. adolescentis SH36,B.adolescentis,GH13,18
+SH36,B. adolescentis SH36,B.adolescentis,GH31,1
+SH36,B. adolescentis SH36,B.adolescentis,GH77,2
+SH36,B. adolescentis SH36,B.adolescentis,CBM48,5
+SH36,B. adolescentis SH36,B.adolescentis,CBM25,1
+SH36,B. adolescentis SH36,B.adolescentis,CBM26,3
+SH38,B. adolescentis SH38,B.adolescentis,GH13,16
+SH38,B. adolescentis SH38,B.adolescentis,GH31,1
+SH38,B. adolescentis SH38,B.adolescentis,GH77,2
+SH38,B. adolescentis SH38,B.adolescentis,CBM48,5
+SH38,B. adolescentis SH38,B.adolescentis,CBM25,2
+SH38,B. adolescentis SH38,B.adolescentis,CBM26,2
+SH11,B. adolescentis ATCC 15703,B.adolescentis,GH13,12
+SH11,B. adolescentis ATCC 15703,B.adolescentis,GH31,1
+SH11,B. adolescentis ATCC 15703,B.adolescentis,GH77,2
+SH11,B. adolescentis ATCC 15703,B.adolescentis,CBM48,3
+SH11,B. adolescentis ATCC 15703,B.adolescentis,CBM25,1
+SH11,B. adolescentis ATCC 15703,B.adolescentis,CBM26,0
+SH18,B. adolescentis SH18,B.adolescentis,GH13,14
+SH18,B. adolescentis SH18,B.adolescentis,GH31,2
+SH18,B. adolescentis SH18,B.adolescentis,GH77,2
+SH18,B. adolescentis SH18,B.adolescentis,CBM48,5
+SH18,B. adolescentis SH18,B.adolescentis,CBM25,1
+SH18,B. adolescentis SH18,B.adolescentis,CBM26,0
+SH60,B. adolescentis SH60,B.adolescentis,GH13,16
+SH60,B. adolescentis SH60,B.adolescentis,GH31,1
+SH60,B. adolescentis SH60,B.adolescentis,GH77,2
+SH60,B. adolescentis SH60,B.adolescentis,CBM48,5
+SH60,B. adolescentis SH60,B.adolescentis,CBM25,2
+SH60,B. adolescentis SH60,B.adolescentis,CBM26,3
+SH01,B. adolescentis iVS-1,B.adolescentis,GH13,16
+SH01,B. adolescentis iVS-1,B.adolescentis,GH31,1
+SH01,B. adolescentis iVS-1,B.adolescentis,GH77,2
+SH01,B. adolescentis iVS-1,B.adolescentis,CBM48,5
+SH01,B. adolescentis iVS-1,B.adolescentis,CBM25,4
+SH01,B. adolescentis iVS-1,B.adolescentis,CBM26,4
+SH12,B. adolescentis L2-32,B.adolescentis,GH13,18
+SH12,B. adolescentis L2-32,B.adolescentis,GH31,1
+SH12,B. adolescentis L2-32,B.adolescentis,GH77,2
+SH12,B. adolescentis L2-32,B.adolescentis,CBM48,5
+SH12,B. adolescentis L2-32,B.adolescentis,CBM25,5
+SH12,B. adolescentis L2-32,B.adolescentis,CBM26,4
+SH240,B. adolescentis SH240,B.adolescentis,GH13,16
+SH240,B. adolescentis SH240,B.adolescentis,GH31,1
+SH240,B. adolescentis SH240,B.adolescentis,GH77,2
+SH240,B. adolescentis SH240,B.adolescentis,CBM48,5
+SH240,B. adolescentis SH240,B.adolescentis,CBM25,2
+SH240,B. adolescentis SH240,B.adolescentis,CBM26,2
+SH220,B. adolescentis PRL 2019,B.adolescentis,GH13,15
+SH220,B. adolescentis PRL 2019,B.adolescentis,GH31,1
+SH220,B. adolescentis PRL 2019,B.adolescentis,GH77,2
+SH220,B. adolescentis PRL 2019,B.adolescentis,CBM48,5
+SH220,B. adolescentis PRL 2019,B.adolescentis,CBM25,2
+SH220,B. adolescentis PRL 2019,B.adolescentis,CBM26,1
+SH169,B. adolescentis SH169,B.adolescentis,GH13,16
+SH169,B. adolescentis SH169,B.adolescentis,GH31,3
+SH169,B. adolescentis SH169,B.adolescentis,GH77,2
+SH169,B. adolescentis SH169,B.adolescentis,CBM48,5
+SH169,B. adolescentis SH169,B.adolescentis,CBM25,1
+SH169,B. adolescentis SH169,B.adolescentis,CBM26,3
+SH171,B. adolescentis SH171,B.adolescentis,GH13,13
+SH171,B. adolescentis SH171,B.adolescentis,GH31,2
+SH171,B. adolescentis SH171,B.adolescentis,GH77,2
+SH171,B. adolescentis SH171,B.adolescentis,CBM48,5
+SH171,B. adolescentis SH171,B.adolescentis,CBM25,1
+SH171,B. adolescentis SH171,B.adolescentis,CBM26,0
+SH168,B. lactis BB-12,Comparator,GH13,13
+SH168,B. lactis BB-12,Comparator,GH31,0
+SH168,B. lactis BB-12,Comparator,GH77,2
+SH168,B. lactis BB-12,Comparator,CBM48,3
+SH168,B. lactis BB-12,Comparator,CBM25,0
+SH168,B. lactis BB-12,Comparator,CBM26,0
+SH99,B. lactis Bl-04,Comparator,GH13,12
+SH99,B. lactis Bl-04,Comparator,GH31,0
+SH99,B. lactis Bl-04,Comparator,GH77,2
+SH99,B. lactis Bl-04,Comparator,CBM48,3
+SH99,B. lactis Bl-04,Comparator,CBM25,0
+SH99,B. lactis Bl-04,Comparator,CBM26,0
+SH89,B. lactis HN019,Comparator,GH13,13
+SH89,B. lactis HN019,Comparator,GH31,0
+SH89,B. lactis HN019,Comparator,GH77,2
+SH89,B. lactis HN019,Comparator,CBM48,3
+SH89,B. lactis HN019,Comparator,CBM25,0
+SH89,B. lactis HN019,Comparator,CBM26,0
+SH23,B. longum 35624,Comparator,GH13,9
+SH23,B. longum 35624,Comparator,GH31,2
+SH23,B. longum 35624,Comparator,GH77,2
+SH23,B. longum 35624,Comparator,CBM48,3
+SH23,B. longum 35624,Comparator,CBM25,0
+SH23,B. longum 35624,Comparator,CBM26,0
+SH102,B. longum BB536,Comparator,GH13,11
+SH102,B. longum BB536,Comparator,GH31,2
+SH102,B. longum BB536,Comparator,GH77,2
+SH102,B. longum BB536,Comparator,CBM48,3
+SH102,B. longum BB536,Comparator,CBM25,0
+SH102,B. longum BB536,Comparator,CBM26,0
+SH141,H. coagulans BC30,Comparator,GH13,6
+SH141,H. coagulans BC30,Comparator,GH31,2
+SH141,H. coagulans BC30,Comparator,GH77,0
+SH141,H. coagulans BC30,Comparator,CBM48,1
+SH141,H. coagulans BC30,Comparator,CBM25,0
+SH141,H. coagulans BC30,Comparator,CBM26,0
+SH167,L. acidophilus NCFM,Comparator,GH13,9
+SH167,L. acidophilus NCFM,Comparator,GH31,3
+SH167,L. acidophilus NCFM,Comparator,GH77,0
+SH167,L. acidophilus NCFM,Comparator,CBM48,2
+SH167,L. acidophilus NCFM,Comparator,CBM25,0
+SH167,L. acidophilus NCFM,Comparator,CBM26,0
+SH199,L. bulgaricus ATCC 11842,Comparator,GH13,3
+SH199,L. bulgaricus ATCC 11842,Comparator,GH31,1
+SH199,L. bulgaricus ATCC 11842,Comparator,GH77,0
+SH199,L. bulgaricus ATCC 11842,Comparator,CBM48,0
+SH199,L. bulgaricus ATCC 11842,Comparator,CBM25,0
+SH199,L. bulgaricus ATCC 11842,Comparator,CBM26,0
+SH103,L. paracasei Shirota,Comparator,GH13,9
+SH103,L. paracasei Shirota,Comparator,GH31,1
+SH103,L. paracasei Shirota,Comparator,GH77,0
+SH103,L. paracasei Shirota,Comparator,CBM48,1
+SH103,L. paracasei Shirota,Comparator,CBM25,0
+SH103,L. paracasei Shirota,Comparator,CBM26,0
+SH101,L. plantarum 299v,Comparator,GH13,11
+SH101,L. plantarum 299v,Comparator,GH31,1
+SH101,L. plantarum 299v,Comparator,GH77,0
+SH101,L. plantarum 299v,Comparator,CBM48,1
+SH101,L. plantarum 299v,Comparator,CBM25,0
+SH101,L. plantarum 299v,Comparator,CBM26,0
+SH164,L. reuteri ATCC PTA 6475,Comparator,GH13,3
+SH164,L. reuteri ATCC PTA 6475,Comparator,GH31,1
+SH164,L. reuteri ATCC PTA 6475,Comparator,GH77,0
+SH164,L. reuteri ATCC PTA 6475,Comparator,CBM48,0
+SH164,L. reuteri ATCC PTA 6475,Comparator,CBM25,0
+SH164,L. reuteri ATCC PTA 6475,Comparator,CBM26,0
+SH104,L. rhamnosus HN001,Comparator,GH13,7
+SH104,L. rhamnosus HN001,Comparator,GH31,1
+SH104,L. rhamnosus HN001,Comparator,GH77,0
+SH104,L. rhamnosus HN001,Comparator,CBM48,1
+SH104,L. rhamnosus HN001,Comparator,CBM25,0
+SH104,L. rhamnosus HN001,Comparator,CBM26,0
+SH98,L. rhamnosus GG,Comparator,GH13,6
+SH98,L. rhamnosus GG,Comparator,GH31,1
+SH98,L. rhamnosus GG,Comparator,GH77,0
+SH98,L. rhamnosus GG,Comparator,CBM48,1
+SH98,L. rhamnosus GG,Comparator,CBM25,0
+SH98,L. rhamnosus GG,Comparator,CBM26,0
+SH123,L. lactis ATCC 11454,Comparator,GH13,8
+SH123,L. lactis ATCC 11454,Comparator,GH31,1
+SH123,L. lactis ATCC 11454,Comparator,GH77,1
+SH123,L. lactis ATCC 11454,Comparator,CBM48,1
+SH123,L. lactis ATCC 11454,Comparator,CBM25,0
+SH123,L. lactis ATCC 11454,Comparator,CBM26,0
+SH163,P. acidilactici ATCC 8042,Comparator,GH13,1
+SH163,P. acidilactici ATCC 8042,Comparator,GH31,2
+SH163,P. acidilactici ATCC 8042,Comparator,GH77,0
+SH163,P. acidilactici ATCC 8042,Comparator,CBM48,0
+SH163,P. acidilactici ATCC 8042,Comparator,CBM25,0
+SH163,P. acidilactici ATCC 8042,Comparator,CBM26,0
+SH166,S. thermophilus ATCC 19258,Comparator,GH13,5
+SH166,S. thermophilus ATCC 19258,Comparator,GH31,0
+SH166,S. thermophilus ATCC 19258,Comparator,GH77,1
+SH166,S. thermophilus ATCC 19258,Comparator,CBM48,2
+SH166,S. thermophilus ATCC 19258,Comparator,CBM25,0
+SH166,S. thermophilus ATCC 19258,Comparator,CBM26,0

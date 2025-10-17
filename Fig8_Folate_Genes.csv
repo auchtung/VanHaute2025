@@ -1,0 +1,125 @@
+Deidentified,Strain,Category,Pathway,Line1,Count,Completeness,Completeness2
+B. adolescentis SH39,B. adolescentis 0990,B. adolescentis,Chorismate,1.7,,1,Complete
+B. adolescentis SH41,B. adolescentis 238,B. adolescentis,Chorismate,1.7,,1,Complete
+B. adolescentis SH172,B. adolescentis 2FL-5484-M-3,B. adolescentis,Chorismate,1.7,,1,Complete
+B. adolescentis SH170,B. adolescentis 2FL-8993-M-7,B. adolescentis,Chorismate,1.7,,1,Complete
+B. adolescentis SH36,B. adolescentis 3331,B. adolescentis,Chorismate,1.7,,1,Complete
+B. adolescentis SH38,B. adolescentis 8086,B. adolescentis,Chorismate,1.7,,1,Complete
+B. adolescentis ATCC 15703,B. adolescentis ATCC 15703,B. adolescentis,Chorismate,1.7,,1,Complete
+B. adolescentis SH18,B. adolescentis CS-1,B. adolescentis,Chorismate,1.7,,1,Complete
+B. adolescentis SH60,B. adolescentis IO-4,B. adolescentis,Chorismate,1.7,,1,Complete
+B. adolescentis iVS-1,B. adolescentis iVS-1,B. adolescentis,Chorismate,1.7,,1,Complete
+B. adolescentis L2-32,B. adolescentis L2-32,B. adolescentis,Chorismate,1.7,,1,Complete
+B. adolescentis SH240,B. adolescentis LCZ3,B. adolescentis,Chorismate,1.7,,1,Complete
+B. adolescentis PRL2019,B. adolescentis PRL2019,B. adolescentis,Chorismate,1.7,,1,Complete
+B. adolescentis SH169,B. adolescentis TI-1717-B-D2-2,B. adolescentis,Chorismate,1.7,,1,Complete
+B. adolescentis SH171,B. adolescentis TI-7227-B-D11-1,B. adolescentis,Chorismate,1.7,,1,Complete
+B. adolescentis SH39,B. adolescentis 0990,B. adolescentis,DHPPP,1.3,,1,Complete
+B. adolescentis SH41,B. adolescentis 238,B. adolescentis,DHPPP,1.3,,1,Complete
+B. adolescentis SH172,B. adolescentis 2FL-5484-M-3,B. adolescentis,DHPPP,1.3,,0.5,Partial
+B. adolescentis SH170,B. adolescentis 2FL-8993-M-7,B. adolescentis,DHPPP,1.3,,1,Complete
+B. adolescentis SH36,B. adolescentis 3331,B. adolescentis,DHPPP,1.3,,0.5,Partial
+B. adolescentis SH38,B. adolescentis 8086,B. adolescentis,DHPPP,1.3,,1,Complete
+B. adolescentis ATCC 15703,B. adolescentis ATCC 15703,B. adolescentis,DHPPP,1.3,,1,Complete
+B. adolescentis SH18,B. adolescentis CS-1,B. adolescentis,DHPPP,1.3,,1,Complete
+B. adolescentis SH60,B. adolescentis IO-4,B. adolescentis,DHPPP,1.3,,1,Complete
+B. adolescentis iVS-1,B. adolescentis iVS-1,B. adolescentis,DHPPP,1.3,,1,Complete
+B. adolescentis L2-32,B. adolescentis L2-32,B. adolescentis,DHPPP,1.3,,1,Complete
+B. adolescentis SH240,B. adolescentis LCZ3,B. adolescentis,DHPPP,1.3,,1,Complete
+B. adolescentis PRL2019,B. adolescentis PRL2019,B. adolescentis,DHPPP,1.3,,0.5,Partial
+B. adolescentis SH169,B. adolescentis TI-1717-B-D2-2,B. adolescentis,DHPPP,1.3,,0.5,Partial
+B. adolescentis SH171,B. adolescentis TI-7227-B-D11-1,B. adolescentis,DHPPP,1.3,,1,Complete
+B. adolescentis SH39,B. adolescentis 0990,B. adolescentis,pABA,1.5,,1,Complete
+B. adolescentis SH41,B. adolescentis 238,B. adolescentis,pABA,1.5,,1,Complete
+B. adolescentis SH172,B. adolescentis 2FL-5484-M-3,B. adolescentis,pABA,1.5,,1,Complete
+B. adolescentis SH170,B. adolescentis 2FL-8993-M-7,B. adolescentis,pABA,1.5,,0.5,Partial
+B. adolescentis SH36,B. adolescentis 3331,B. adolescentis,pABA,1.5,,1,Complete
+B. adolescentis SH38,B. adolescentis 8086,B. adolescentis,pABA,1.5,,1,Complete
+B. adolescentis ATCC 15703,B. adolescentis ATCC 15703,B. adolescentis,pABA,1.5,,1,Complete
+B. adolescentis SH18,B. adolescentis CS-1,B. adolescentis,pABA,1.5,,1,Complete
+B. adolescentis SH60,B. adolescentis IO-4,B. adolescentis,pABA,1.5,,1,Complete
+B. adolescentis iVS-1,B. adolescentis iVS-1,B. adolescentis,pABA,1.5,,1,Complete
+B. adolescentis L2-32,B. adolescentis L2-32,B. adolescentis,pABA,1.5,,1,Complete
+B. adolescentis SH240,B. adolescentis LCZ3,B. adolescentis,pABA,1.5,,0.5,Partial
+B. adolescentis PRL2019,B. adolescentis PRL2019,B. adolescentis,pABA,1.5,,1,Complete
+B. adolescentis SH169,B. adolescentis TI-1717-B-D2-2,B. adolescentis,pABA,1.5,,1,Complete
+B. adolescentis SH171,B. adolescentis TI-7227-B-D11-1,B. adolescentis,pABA,1.5,,1,Complete
+B. adolescentis SH39,B. adolescentis 0990,B. adolescentis,THF,1.1,,1,Complete
+B. adolescentis SH41,B. adolescentis 238,B. adolescentis,THF,1.1,,1,Complete
+B. adolescentis SH172,B. adolescentis 2FL-5484-M-3,B. adolescentis,THF,1.1,,1,Complete
+B. adolescentis SH170,B. adolescentis 2FL-8993-M-7,B. adolescentis,THF,1.1,,1,Complete
+B. adolescentis SH36,B. adolescentis 3331,B. adolescentis,THF,1.1,,1,Complete
+B. adolescentis SH38,B. adolescentis 8086,B. adolescentis,THF,1.1,,1,Complete
+B. adolescentis ATCC 15703,B. adolescentis ATCC 15703,B. adolescentis,THF,1.1,,1,Complete
+B. adolescentis SH18,B. adolescentis CS-1,B. adolescentis,THF,1.1,,1,Complete
+B. adolescentis SH60,B. adolescentis IO-4,B. adolescentis,THF,1.1,,1,Complete
+B. adolescentis iVS-1,B. adolescentis iVS-1,B. adolescentis,THF,1.1,,1,Complete
+B. adolescentis L2-32,B. adolescentis L2-32,B. adolescentis,THF,1.1,,1,Complete
+B. adolescentis SH240,B. adolescentis LCZ3,B. adolescentis,THF,1.1,,1,Complete
+B. adolescentis PRL2019,B. adolescentis PRL2019,B. adolescentis,THF,1.1,,1,Complete
+B. adolescentis SH169,B. adolescentis TI-1717-B-D2-2,B. adolescentis,THF,1.1,,1,Complete
+B. adolescentis SH171,B. adolescentis TI-7227-B-D11-1,B. adolescentis,THF,1.1,,1,Complete
+B. lactis 001,B. lactis BB-12,Comparator,Chorismate,1.7,,1,Complete
+B. lactis 002,B. lactis Bl-04,Comparator,Chorismate,1.7,,1,Complete
+B. lactis 003,B. lactis HN019,Comparator,Chorismate,1.7,,1,Complete
+B. longum 004,B. longum 35624,Comparator,Chorismate,1.7,,1,Complete
+B. longum 005,B. longum BB536,Comparator,Chorismate,1.7,,1,Complete
+H. coagulans 006,H. coagulans BC30,Comparator,Chorismate,1.7,,0.5,Partial
+L. acidophilus 007,L. acidophilus NCFM,Comparator,Chorismate,1.7,,0,Absent
+L. bulgaricus ATCC 11842,L. bulgaricus ATCC 11842,Comparator,Chorismate,1.7,,0,Absent
+L. lactis ATCC 11454,L. lactis ATCC 11454,Comparator,Chorismate,1.7,,0.5,Partial
+L. paracasei 008,L. paracasei Shirota,Comparator,Chorismate,1.7,,0,Absent
+L. plantarum 009,L. plantarum 299v,Comparator,Chorismate,1.7,,0,Absent
+L. reuteri 015,L. reuteri ATCC PTA 6475,Comparator,Chorismate,1.7,,0,Absent
+L. rhamnosus 010,L. rhamnosus GG,Comparator,Chorismate,1.7,,0,Absent
+L. rhamnosus 011,L. rhamnosus HN001,Comparator,Chorismate,1.7,,0,Absent
+P. acidilactici ATCC 8042,P. acidilactici ATCC 8042,Comparator,Chorismate,1.7,,0,Absent
+S. thermophilus ATCC 19258,S. thermophilus ATCC 19258,Comparator,Chorismate,1.7,,0.5,Partial
+B. lactis 001,B. lactis BB-12,Comparator,DHPPP,1.3,,0.5,Partial
+B. lactis 002,B. lactis Bl-04,Comparator,DHPPP,1.3,,0.5,Partial
+B. lactis 003,B. lactis HN019,Comparator,DHPPP,1.3,,0.5,Partial
+B. longum 004,B. longum 35624,Comparator,DHPPP,1.3,,0.5,Partial
+B. longum 005,B. longum BB536,Comparator,DHPPP,1.3,,0.5,Partial
+H. coagulans 006,H. coagulans BC30,Comparator,DHPPP,1.3,,0,Absent
+L. acidophilus 007,L. acidophilus NCFM,Comparator,DHPPP,1.3,,0,Absent
+L. bulgaricus ATCC 11842,L. bulgaricus ATCC 11842,Comparator,DHPPP,1.3,,0,Absent
+L. lactis ATCC 11454,L. lactis ATCC 11454,Comparator,DHPPP,1.3,,0,Absent
+L. paracasei 008,L. paracasei Shirota,Comparator,DHPPP,1.3,,0,Absent
+L. plantarum 009,L. plantarum 299v,Comparator,DHPPP,1.3,,0,Absent
+L. reuteri 015,L. reuteri ATCC PTA 6475,Comparator,DHPPP,1.3,,0,Absent
+L. rhamnosus 010,L. rhamnosus GG,Comparator,DHPPP,1.3,,0,Absent
+L. rhamnosus 011,L. rhamnosus HN001,Comparator,DHPPP,1.3,,0,Absent
+P. acidilactici ATCC 8042,P. acidilactici ATCC 8042,Comparator,DHPPP,1.3,,0,Absent
+S. thermophilus ATCC 19258,S. thermophilus ATCC 19258,Comparator,DHPPP,1.3,,0.5,Partial
+B. lactis 001,B. lactis BB-12,Comparator,pABA,1.5,,0.5,Partial
+B. lactis 002,B. lactis Bl-04,Comparator,pABA,1.5,,0.5,Partial
+B. lactis 003,B. lactis HN019,Comparator,pABA,1.5,,0.5,Partial
+B. longum 004,B. longum 35624,Comparator,pABA,1.5,,0.5,Partial
+B. longum 005,B. longum BB536,Comparator,pABA,1.5,,0.5,Partial
+H. coagulans 006,H. coagulans BC30,Comparator,pABA,1.5,,0,Absent
+L. acidophilus 007,L. acidophilus NCFM,Comparator,pABA,1.5,,0,Absent
+L. bulgaricus ATCC 11842,L. bulgaricus ATCC 11842,Comparator,pABA,1.5,,0,Absent
+L. lactis ATCC 11454,L. lactis ATCC 11454,Comparator,pABA,1.5,,0,Absent
+L. paracasei 008,L. paracasei Shirota,Comparator,pABA,1.5,,0,Absent
+L. plantarum 009,L. plantarum 299v,Comparator,pABA,1.5,,0,Absent
+L. reuteri 015,L. reuteri ATCC PTA 6475,Comparator,pABA,1.5,,0,Absent
+L. rhamnosus 010,L. rhamnosus GG,Comparator,pABA,1.5,,0,Absent
+L. rhamnosus 011,L. rhamnosus HN001,Comparator,pABA,1.5,,0,Absent
+P. acidilactici ATCC 8042,P. acidilactici ATCC 8042,Comparator,pABA,1.5,,0,Absent
+S. thermophilus ATCC 19258,S. thermophilus ATCC 19258,Comparator,pABA,1.5,,0,Absent
+B. lactis 001,B. lactis BB-12,Comparator,THF,1.1,,0.5,Partial
+B. lactis 002,B. lactis Bl-04,Comparator,THF,1.1,,0.5,Partial
+B. lactis 003,B. lactis HN019,Comparator,THF,1.1,,0.5,Partial
+B. longum 004,B. longum 35624,Comparator,THF,1.1,,1,Complete
+B. longum 005,B. longum BB536,Comparator,THF,1.1,,1,Complete
+H. coagulans 006,H. coagulans BC30,Comparator,THF,1.1,,0,Absent
+L. acidophilus 007,L. acidophilus NCFM,Comparator,THF,1.1,,0,Absent
+L. bulgaricus ATCC 11842,L. bulgaricus ATCC 11842,Comparator,THF,1.1,,0,Absent
+L. lactis ATCC 11454,L. lactis ATCC 11454,Comparator,THF,1.1,,0,Absent
+L. paracasei 008,L. paracasei Shirota,Comparator,THF,1.1,,0,Absent
+L. plantarum 009,L. plantarum 299v,Comparator,THF,1.1,,0,Absent
+L. reuteri 015,L. reuteri ATCC PTA 6475,Comparator,THF,1.1,,0,Absent
+L. rhamnosus 010,L. rhamnosus GG,Comparator,THF,1.1,,0,Absent
+L. rhamnosus 011,L. rhamnosus HN001,Comparator,THF,1.1,,0,Absent
+P. acidilactici ATCC 8042,P. acidilactici ATCC 8042,Comparator,THF,1.1,,0,Absent
+S. thermophilus ATCC 19258,S. thermophilus ATCC 19258,Comparator,THF,1.1,,0,Absent
